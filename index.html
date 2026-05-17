@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opérations — Politique de confidentialité / Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #4f8ef7, #a259f7);
+      color: white;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; opacity: 0.85; font-size: 1rem; }
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 24px 0;
+    }
+    .lang-toggle button {
+      padding: 8px 22px;
+      border: 2px solid #4f8ef7;
+      border-radius: 20px;
+      background: white;
+      color: #4f8ef7;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .lang-toggle button.active,
+    .lang-toggle button:hover {
+      background: #4f8ef7;
+      color: white;
+    }
+    main {
+      max-width: 680px;
+      margin: 28px auto 60px;
+      padding: 0 20px;
+    }
+    .section {
+      background: white;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #4f8ef7;
+    }
+    .section p { font-size: 0.95rem; color: #3a3a3c; }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #888;
+      padding-bottom: 40px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Opérations</h1>
+  <p>Politique de confidentialité &amp; Privacy Policy</p>
+</header>
+
+<div class="lang-toggle">
+  <button id="btn-fr" class="active" onclick="setLang('fr')">Français</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<main>
+
+  <!-- FRENCH -->
+  <div data-lang="fr" class="visible">
+    <div class="section">
+      <h2>Utilisation</h2>
+      <p>L'application Opérations est destinée à un usage éducatif personnel. Elle est conçue pour aider les élèves du primaire à comprendre et pratiquer les opérations mathématiques.</p>
+    </div>
+    <div class="section">
+      <h2>Données personnelles</h2>
+      <p>L'application ne collecte, ne stocke et ne transmet aucune donnée personnelle. Tout fonctionne localement sur l'appareil, sans connexion internet requise.</p>
+    </div>
+    <div class="section">
+      <h2>Propriété intellectuelle</h2>
+      <p>L'ensemble des contenus (textes, illustrations, algorithmes) est la propriété de l'auteur. Toute reproduction ou distribution sans autorisation est interdite.</p>
+    </div>
+    <div class="section">
+      <h2>Contact</h2>
+      <p>Pour toute question ou suggestion, vous pouvez contacter le développeur via la page web de l'application&nbsp;: <a href="https://boboul-cloud.github.io">boboul-cloud.github.io</a>.</p>
+    </div>
+  </div>
+
+  <!-- ENGLISH -->
+  <div data-lang="en">
+    <div class="section">
+      <h2>Usage</h2>
+      <p>The Opérations app is intended for personal educational use. It is designed to help primary school pupils understand and practise mathematical operations.</p>
+    </div>
+    <div class="section">
+      <h2>Personal data</h2>
+      <p>The app does not collect, store or transmit any personal data. Everything runs locally on your device with no internet connection required.</p>
+    </div>
+    <div class="section">
+      <h2>Intellectual property</h2>
+      <p>All content (text, illustrations, algorithms) is the property of the author. Any reproduction or distribution without permission is prohibited.</p>
+    </div>
+    <div class="section">
+      <h2>Contact</h2>
+      <p>For any question or suggestion, you can contact the developer via the app's web page: <a href="https://boboul-cloud.github.io">boboul-cloud.github.io</a>.</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Opérations — <a href="https://boboul-cloud.github.io">boboul-cloud.github.io</a></p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('visible', el.dataset.lang === lang);
+    });
+    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  }
+</script>
+
+</body>
+</html>
